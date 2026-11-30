@@ -1,0 +1,8 @@
+Coloca aquí la música de fondo.
+
+1. Renombra tu archivo a: cancion.mp3
+   (o cambia la ruta en src/data/eventConfig.js → music)
+2. Ejecuta `npm run dev` y toca la invitación para escucharla.
+
+La música se reproduce en bucle con volumen al 40% y puede
+pausarse/reanudarse con el botón flotante de la esquina superior derecha.
